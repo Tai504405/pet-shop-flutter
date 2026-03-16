@@ -1,4 +1,4 @@
-# Petivo - Ứng dụng Quản lý & Mua sắm sản phẩm Thú cưng
+#  Ứng dụng Quản lý & Mua sắm sản phẩm Thú cưng
 
 Petivo là một ứng dụng di động được xây dựng bằng Flutter, cung cấp giải pháp mua sắm phụ kiện, thức ăn và đồ dùng cho thú cưng một cách tiện lợi. Ứng dụng tích hợp hệ thống quản lý đơn hàng và phân quyền người dùng thông qua Firebase.
 
